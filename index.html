@@ -119,16 +119,6 @@
             box-shadow: 0 12px 40px rgba(99, 102, 241, 0.45);
         }
 
-        .btn-secondary {
-            background: rgba(255, 255, 255, 0.08);
-            color: #fff;
-            border: 1px solid rgba(255, 255, 255, 0.12);
-        }
-
-        .btn-secondary:hover {
-            background: rgba(255, 255, 255, 0.12);
-        }
-
         .btn svg {
             width: 24px;
             height: 24px;
@@ -185,39 +175,7 @@
             line-height: 1.6;
         }
 
-        .screenshots {
-            padding: 4rem 2rem;
-            text-align: center;
-        }
-
-        .screenshots h2 {
-            font-size: 2rem;
-            margin-bottom: 2.5rem;
-            color: #e2e8f0;
-        }
-
-        .screenshots-scroll {
-            display: flex;
-            gap: 1.5rem;
-            justify-content: center;
-            flex-wrap: wrap;
-            max-width: 900px;
-            margin: 0 auto;
-        }
-
-        .screenshot-placeholder {
-            width: 180px;
-            height: 320px;
-            background: linear-gradient(135deg, rgba(99, 102, 241, 0.15), rgba(139, 92, 246, 0.1));
-            border: 1px solid rgba(99, 102, 241, 0.2);
-            border-radius: 20px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #818cf8;
-            font-size: 0.9rem;
-        }
-
+        /* CTA Section */
         .cta {
             padding: 6rem 2rem;
             text-align: center;
@@ -289,13 +247,7 @@
                 font-size: 0.9rem;
             }
 
-            .screenshot-placeholder {
-                width: 140px;
-                height: 250px;
-            }
-
             .features,
-            .screenshots,
             .cta {
                 padding-left: 1rem;
                 padding-right: 1rem;
@@ -313,18 +265,11 @@
         <p class="tagline">Kendi insan kaynakları imparatorluğunu kur. İşe al, yönet, büyüt!</p>
 
         <div class="download-buttons">
-            <a href="#" class="btn btn-primary" aria-label="Google Play'den indir">
+            <a href="https://play.google.com/store/apps/details?id=com.kolegames.hirefire" class="btn btn-primary" aria-label="Google Play'den indir">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M17.523 2.237a.625.625 0 0 0-.903.09L12.5 7.756l-1.989-2.49a.625.625 0 0 0-.978 0L3.393 12.62a.625.625 0 0 0 .098.878l7.5 6a.625.625 0 0 0 .778 0l7.5-6a.625.625 0 0 0 .098-.878l-1.844-2.313z"/>
                 </svg>
                 Google Play
-            </a>
-
-            <a href="#" class="btn btn-secondary" aria-label="App Store'dan indir">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
-                </svg>
-                App Store
             </a>
         </div>
     </section>
@@ -371,17 +316,6 @@
         </div>
     </section>
 
-    <!-- Screenshots -->
-    <section class="screenshots">
-        <h2>Ekran Görüntüleri</h2>
-        <div class="screenshots-scroll">
-            <div class="screenshot-placeholder">Ekran 1</div>
-            <div class="screenshot-placeholder">Ekran 2</div>
-            <div class="screenshot-placeholder">Ekran 3</div>
-            <div class="screenshot-placeholder">Ekran 4</div>
-        </div>
-    </section>
-
     <!-- CTA -->
     <section class="cta">
         <div class="cta-box">
@@ -389,18 +323,11 @@
             <p>HR Tycoon şimdi ücretsiz. Kendi şirketini kurmaya bugün başla.</p>
 
             <div class="download-buttons">
-                <a href="#" class="btn btn-primary" aria-label="Google Play'den indir">
+                <a href="https://play.google.com/store/apps/details?id=com.kolegames.hirefire" class="btn btn-primary" aria-label="Google Play'den indir">
                     <svg viewBox="0 0 24 24" aria-hidden="true">
                         <path d="M17.523 2.237a.625.625 0 0 0-.903.09L12.5 7.756l-1.989-2.49a.625.625 0 0 0-.978 0L3.393 12.62a.625.625 0 0 0 .098.878l7.5 6a.625.625 0 0 0 .778 0l7.5-6a.625.625 0 0 0 .098-.878l-1.844-2.313z"/>
                     </svg>
                     Google Play
-                </a>
-
-                <a href="#" class="btn btn-secondary" aria-label="App Store'dan indir">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
-                    </svg>
-                    App Store
                 </a>
             </div>
         </div>
